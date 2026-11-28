@@ -1,0 +1,6 @@
+project,module
+HBASE,HBase
+HDFS,HDFS
+HADOOP,Hadoop Common
+HIVE,Hive
+MAPREDUCE,MapReduce

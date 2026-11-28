@@ -1,0 +1,6 @@
+module,defects,escalations,escalated_defects,escalations_per_100_defects,share_of_all_escalations_pct,platinum_escalations,open_escalations
+HBase,4722,707,572,14.97,27.71,183,129
+HDFS,2091,397,290,18.99,15.56,96,117
+Hadoop Common,4071,676,511,16.61,26.5,174,129
+Hive,2937,260,232,8.85,10.19,67,100
+MapReduce,2737,511,396,18.67,20.03,136,145

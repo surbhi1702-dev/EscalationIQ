@@ -1,0 +1,17 @@
+theme_id,theme_label,top_terms,defects,escalations,share_of_escalations_pct,share_of_defects_pct,escalations_per_100_defects,critical_share_pct,mttr_median_days,mttr_p90_days,escape_rate_pct,open_defects,escalation_rank
+3,General code defects (catch-all),"remove, client, code, log, broken, thread, warnings, add, javadoc, class",4551,692.0,27.13,27.49,15.2,15.03,4.466,85.758,44.81,1090,1
+2,Wrong query results and values,"value, column, row, return, key, returns, null, query, columns, string",1455,218.0,8.55,8.79,15.0,12.03,6.547,92.271,48.11,411,2
+13,NameNode and DataNode block handling,"namenode, block, datanode, blocks, nn, dn, dfs, datanodes, node, data",843,203.0,7.96,5.09,24.1,21.0,11.919,151.725,50.32,246,3
+11,File paths and directories,"file, files, directory, path, dfs, log, directories, user, read, fs",1078,175.0,6.86,6.51,16.2,16.42,8.36,129.695,48.43,307,4
+7,Region assignment and master,"region, master, server, regions, meta, region server, split, rs, regionserver, cluster",907,169.0,6.62,5.48,18.6,25.03,4.911,82.965,52.07,142,5
+9,Map/reduce task execution,"task, map, tasks, reduce, map reduce, job, tasktracker, progress, output, tracker",806,156.0,6.12,4.87,19.4,22.46,10.998,114.205,52.62,253,6
+10,JobTracker and job history,"job, history, jobs, job history, jobtracker, tracker, jobhistory, job tracker, failed, mapred",724,153.0,6.0,4.37,21.1,20.72,13.245,127.111,47.83,258,7
+0,Unit test failures,"tests, test, failing, unit, fail, unit tests, tests fail, failures, unit test, windows",1166,135.0,5.29,7.04,11.6,16.21,2.872,53.182,23.79,242,8
+15,"Build, packaging and dependencies","build, version, jar, ant, compile, dependency, eclipse, common, maven, xml",1014,131.0,5.14,6.12,12.9,17.46,3.239,81.372,27.18,244,9
+1,Table and partition DDL,"table, create, partition, create table, column, tables, select, alter, data, insert",811,105.0,4.12,4.9,12.9,12.08,7.053,127.059,39.4,291,10
+4,Flaky and Windows-only test failures,"fails, test, fails windows, windows, test fails, intermittently, occasionally, fails intermittently, fails occasionally, fails branch",819,96.0,3.76,4.95,11.7,18.56,4.072,83.841,25.75,164,11
+12,Configuration defaults,"configuration, default, xml, default xml, site, site xml, conf, property, config, value",677,80.0,3.14,4.09,11.8,11.08,4.933,119.533,44.44,190,12
+6,Unhandled exceptions,"exception, throws, throw, throws exception, throw exception, thrown, pointer exception, null pointer, null, pointer",445,68.0,2.67,2.69,15.3,15.51,6.111,109.956,47.57,124,13
+5,Feature does not work as documented,"work, file, work properly, correctly, properly, work correctly, windows, code, test, shell",455,66.0,2.59,2.75,14.5,14.29,5.935,83.656,37.8,122,14
+14,NullPointerExceptions,"npe, throws npe, throws, null, fails npe, throw npe, fails, throw, table, causes npe",386,56.0,2.2,2.33,14.5,18.91,4.496,81.383,41.98,74,15
+8,Start-up scripts and daemons,"sh, bin, scripts, script, start, config, daemon, env, home, daemon sh",421,48.0,1.88,2.54,11.4,11.16,4.725,64.403,47.72,112,16

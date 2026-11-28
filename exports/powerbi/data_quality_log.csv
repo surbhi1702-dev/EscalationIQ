@@ -1,0 +1,31 @@
+table,rule,rows_affected,note
+issues,raw rows loaded,35346,source=ortu_jira_social_repository_dump
+issues,kept issue_type = Bug,19362,dropped 15984 non-bug issues
+issues,exact duplicate issue_key removed,0,
+issues,"timestamps converted to UTC (naive, UTC+8)",19362,
+changelog,dropped placeholder epoch timestamps (1970-01-01),0,
+issues,severity normalised to S1..S5,19362,0 unmapped -> 'Unknown'
+issues,priority changed after triage (initial severity kept separately),1764,
+status_changes,"transition before issue creation (kept, flagged)",0,
+issues,resolved_at missing on a closed issue -> filled from last Resolved/Closed transition,0,
+issues,resolved_at still missing -> fell back to updated_at,0,
+issues,resolved_at earlier than created_at -> set to null,0,
+issues,resolved_at present on an open/reopened issue -> cleared,0,
+issues,closed as Duplicate (excluded from defect KPIs),1518,
+issues,"possible duplicate (same title, same module, <=30 days apart; flagged, not dropped)",23,
+releases,release date source = estimated,119,
+releases,release date source = jira,87,
+releases,release date source = unknown,58,
+releases,release date source = train,47,
+issue_versions,version link points at another project's version row (date not trusted),17183,dump stores one version row per name across instances
+issues,escape status known (affects version with a release date),11470,True = reported against an already-shipped version
+issues,component unknown -> 'Unspecified',17321,
+issues,final defect rows,19362,
+escalations,raw simulated tickets,2702,
+escalations,issue_key trimmed and upper-cased,266,
+escalations,"local timestamps (3 formats, 3 time zones) converted to UTC",2702,
+escalations,free-text severity normalised,2702,"HIGH, High, Low, Normal, P0, P1, P2, P3, P4, SEV1, Sev-1, Sev-2, Sev-3, Sev-4, Urgent, blocker, crit, critical, low, major, medium, minor, trivial"
+escalations,missing customer_tier filled from customer master,133,
+escalations,ticket points at a key that does not exist -> dropped,32,
+escalations,re-submitted duplicate (same customer + defect within 48 h) -> dropped,119,
+escalations,final escalation rows,2551,

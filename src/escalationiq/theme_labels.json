@@ -1,0 +1,18 @@
+{
+  "0": "Unit test failures",
+  "1": "Table and partition DDL",
+  "2": "Wrong query results and values",
+  "3": "General code defects (catch-all)",
+  "4": "Flaky and Windows-only test failures",
+  "5": "Feature does not work as documented",
+  "6": "Unhandled exceptions",
+  "7": "Region assignment and master",
+  "8": "Start-up scripts and daemons",
+  "9": "Map/reduce task execution",
+  "10": "JobTracker and job history",
+  "11": "File paths and directories",
+  "12": "Configuration defaults",
+  "13": "NameNode and DataNode block handling",
+  "14": "NullPointerExceptions",
+  "15": "Build, packaging and dependencies"
+}

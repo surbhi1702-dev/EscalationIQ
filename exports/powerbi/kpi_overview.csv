@@ -1,0 +1,7 @@
+module,defects,open_defects,open_critical,mttr_median_days,mttr_p90_days,reopen_rate_pct,escape_rate_pct,critical_share_pct,backlog_median_age_days,open_over_1y,escalations_simulated
+HBase,4722,768,60,2.839,58.21,6.74,51.92,16.98,474.0,454,707
+HDFS,2091,727,46,6.813,144.224,6.51,39.31,14.49,613.0,517,397
+Hadoop Common,4071,736,39,6.725,89.165,5.49,46.99,21.27,656.5,515,676
+Hive,2937,980,48,6.041,104.148,2.75,20.94,8.85,460.5,554,260
+MapReduce,2737,1059,22,10.087,138.716,4.83,42.63,17.72,856.0,853,511
+All modules,16558,4270,215,5.49,93.938,5.48,42.65,16.4,606.5,2893,2551

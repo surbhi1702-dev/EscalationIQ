@@ -1,0 +1,41 @@
+createOrReplace
+
+	relationship rel_module_defects
+		fromColumn: 'eiq v_defects'.module
+		toColumn: Module.module
+
+	relationship rel_module_v_arrival_closure_monthly
+		fromColumn: 'eiq v_arrival_closure_monthly'.module
+		toColumn: Module.module
+
+	relationship rel_module_v_backlog_aging
+		fromColumn: 'eiq v_backlog_aging'.module
+		toColumn: Module.module
+
+	relationship rel_module_v_mttr_monthly
+		fromColumn: 'eiq v_mttr_monthly'.module
+		toColumn: Module.module
+
+	relationship rel_module_v_open_risk
+		fromColumn: 'eiq v_open_risk'.module
+		toColumn: Module.module
+
+	relationship rel_module_v_reopen_rate
+		fromColumn: 'eiq v_reopen_rate'.module
+		toColumn: Module.module
+
+	relationship rel_module_v_escape_rate
+		fromColumn: 'eiq v_escape_rate'.module
+		toColumn: Module.module
+
+	relationship rel_module_v_theme_by_module
+		fromColumn: 'eiq v_theme_by_module'.module
+		toColumn: Module.module
+
+	relationship rel_defects_escalations
+		fromColumn: 'eiq escalations'.issue_key
+		toColumn: 'eiq v_defects'.issue_key
+
+	relationship rel_date_defects
+		fromColumn: 'eiq v_defects'.created_month
+		toColumn: Date.Date

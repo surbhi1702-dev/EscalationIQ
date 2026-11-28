@@ -1,0 +1,192 @@
+module,component,defects,critical_defects,critical_share_pct
+All modules,(all),16558,2716,16.4
+MapReduce,contrib/eclipse-plugin,1,0,0.0
+Hive,Metastore,34,6,17.65
+HDFS,caching,2,0,0.0
+MapReduce,tools/rumen,8,0,0.0
+Hadoop Common,contrib/chukwa,6,0,0.0
+Hive,Vectorization,1,0,0.0
+Hadoop Common,documentation,16,1,6.25
+HDFS,namenode,19,3,15.79
+HBase,hadoop2,2,0,0.0
+HBase,Unspecified,4477,756,16.89
+HBase,contrib/hbase,19,2,10.53
+MapReduce,client,5,2,40.0
+Hadoop Common,tools/harchive,3,3,100.0
+MapReduce,jobtracker,17,2,11.76
+HDFS,ha,8,3,37.5
+MapReduce,jobhistoryserver,3,2,66.67
+Hadoop Common,viewfs,8,3,37.5
+HDFS,dfs,17,2,11.76
+MapReduce,Unspecified,2395,423,17.66
+Hive,Clients,4,0,0.0
+Hive,File Formats,9,0,0.0
+Hive,HiveServer2,11,1,9.09
+MapReduce,mr-am,4,1,25.0
+MapReduce,distributed-cache,6,1,16.67
+Hadoop Common,contrib/hive,7,0,0.0
+Hadoop Common,scripts,9,2,22.22
+HBase,migration,3,1,33.33
+Hive,HBase Handler,13,2,15.38
+HBase,Usability,11,1,9.09
+HBase,snapshots,3,0,0.0
+Hadoop Common,contrib/capacity-sched,6,2,33.33
+HBase,Scanners,1,0,0.0
+MapReduce,scheduler,3,0,0.0
+MapReduce,distcp,5,0,0.0
+HDFS,nfs,2,0,0.0
+HBase,test,29,0,0.0
+HBase,Coprocessors,1,1,100.0
+Hadoop Common,contrib/hod,8,0,0.0
+Hive,JDBC,11,0,0.0
+HDFS,snapshots,8,1,12.5
+MapReduce,applicationmaster,9,4,44.44
+MapReduce,contrib/streaming,29,0,0.0
+MapReduce,contrib/sqoop,3,0,0.0
+HDFS,datanode,3,0,0.0
+Hive,SQL,3,0,0.0
+Hadoop Common,name-node,1,1,100.0
+MapReduce,contrib/raid,10,2,20.0
+Hadoop Common,test,49,6,12.24
+HBase,UI,3,1,33.33
+HDFS,name-node,41,5,12.2
+Hadoop Common,trash,1,1,100.0
+Hive,Locking,2,0,0.0
+HBase,Protobufs,1,1,100.0
+HBase,MTTR,2,0,0.0
+MapReduce,documentation,8,1,12.5
+HBase,rest,3,0,0.0
+HDFS,tools,3,0,0.0
+HBase,client,6,3,50.0
+Hive,UDF,11,0,0.0
+Hive,Serializers/Deserializers,31,2,6.45
+Hadoop Common,fs,60,10,16.67
+MapReduce,performance,3,0,0.0
+HBase,util,10,2,20.0
+HBase,security,4,2,50.0
+HDFS,fuse-dfs,2,0,0.0
+Hadoop Common,dfs,124,42,33.87
+HBase,HFile,1,0,0.0
+HBase,hbck,5,0,0.0
+Hive,Windows,4,0,0.0
+Hive,Configuration,10,1,10.0
+Hadoop Common,record,6,0,0.0
+HBase,Compaction,4,0,0.0
+MapReduce,task-controller,4,0,0.0
+Hive,Testing Infrastructure,18,2,11.11
+Hive,Indexing,1,0,0.0
+MapReduce,contrib/vertica,2,0,0.0
+Hadoop Common,util,9,3,33.33
+HBase,master,12,4,33.33
+Hive,Database/Schema,5,1,20.0
+MapReduce,build,14,2,14.29
+HDFS,contrib/hdfsproxy,3,0,0.0
+HBase,shell,4,0,0.0
+HDFS,hdfs client,20,5,25.0
+HDFS,security,2,1,50.0
+MapReduce,mapred,11,0,0.0
+HDFS,scripts,4,1,25.0
+HDFS,build,15,3,20.0
+HBase,Balancer,1,0,0.0
+HBase,Performance,5,2,40.0
+Hive,Build Infrastructure,19,1,5.26
+HBase,regionserver,30,11,36.67
+Hive,HCatalog,13,1,7.69
+HDFS,webhdfs,21,7,33.33
+HDFS,contrib/fuse-dfs,9,0,0.0
+MapReduce,contrib/index,2,0,0.0
+HBase,Thrift,1,0,0.0
+MapReduce,mrv1,4,0,0.0
+Hadoop Common,contrib/streaming,4,1,25.0
+Hadoop Common,native,8,0,0.0
+Hadoop Common,examples,1,0,0.0
+MapReduce,security,6,2,33.33
+MapReduce,nodemanager,4,3,75.0
+HBase,documentation,6,0,0.0
+HDFS,contrib/thriftfs,3,0,0.0
+MapReduce,resourcemanager,1,1,100.0
+Hadoop Common,nfs,1,0,0.0
+Hadoop Common,net,2,0,0.0
+HDFS,contrib/libhdfs,2,2,100.0
+HBase,scripts,5,0,0.0
+Hive,CLI,7,0,0.0
+MapReduce,mrv2,91,27,29.67
+MapReduce,contrib/fair-share,2,0,0.0
+HBase,thrift,4,1,25.0
+HBase,metrics,5,1,20.0
+HBase,Zookeeper,2,1,50.0
+Hadoop Common,Unspecified,3563,732,20.54
+MapReduce,tasktracker,12,1,8.33
+HBase,Replication,4,1,25.0
+Hive,Tez,2,0,0.0
+Hadoop Common,contrib/fuse-dfs,1,1,100.0
+HDFS,qjm,2,0,0.0
+HBase,monitoring,1,0,0.0
+Hive,Shims,3,0,0.0
+HBase,performance,3,0,0.0
+HDFS,hdfs-client,1,0,0.0
+Hive,Tests,8,0,0.0
+Hadoop Common,metrics,4,0,0.0
+MapReduce,benchmarks,1,0,0.0
+HDFS,data-node,25,4,16.0
+HDFS,Unspecified,1809,259,14.32
+HBase,mapred,1,0,0.0
+MapReduce,fs,1,0,0.0
+Hadoop Common,tools,1,0,0.0
+HDFS,Balancer,1,1,100.0
+Hadoop Common,build,31,12,38.71
+Hadoop Common,io,16,1,6.25
+Hive,Diagnosability,10,0,0.0
+HDFS,federation,1,0,0.0
+HBase,IPC/RPC,2,0,0.0
+Hadoop Common,ha,3,1,33.33
+MapReduce,contrib/gridmix,2,1,50.0
+Hive,Logging,4,0,0.0
+HBase,mapreduce,12,2,16.67
+Hive,Statistics,2,0,0.0
+HDFS,balancer,5,0,0.0
+Hive,PTF-Windowing,3,0,0.0
+Hadoop Common,ipc,10,1,10.0
+MapReduce,harchive,3,0,0.0
+Hive,Unspecified,2520,223,8.85
+Hive,Security,11,2,18.18
+MapReduce,examples,8,0,0.0
+Hadoop Common,performance,2,1,50.0
+HBase,filters,4,2,50.0
+HBase,replication,2,0,0.0
+Hadoop Common,libhdfs,2,0,0.0
+Hive,Documentation,4,0,0.0
+HBase,wal,2,1,50.0
+Hadoop Common,conf,6,3,50.0
+HDFS,libhdfs,3,0,0.0
+Hive,Authorization,12,2,16.67
+HBase,coprocessors,6,0,0.0
+HDFS,documentation,5,0,0.0
+MapReduce,task,7,2,28.57
+Hadoop Common,fs/s3,2,0,0.0
+Hive,Server Infrastructure,7,1,14.29
+MapReduce,contrib/capacity-sched,7,2,28.57
+HBase,Client,7,1,14.29
+HBase,Region Assignment,5,1,20.0
+MapReduce,pipes,3,0,0.0
+Hadoop Common,benchmarks,1,0,0.0
+MapReduce,job submission,2,1,50.0
+Hive,WebHCat,5,0,0.0
+Hadoop Common,tools/distcp,2,1,50.0
+Hive,Query Processor,138,15,10.87
+Hadoop Common,auto-failover,4,2,50.0
+MapReduce,test,38,5,13.16
+HBase,build,9,3,33.33
+Hadoop Common,security,19,4,21.05
+Hadoop Common,contrib/eclipse-plugin,1,0,0.0
+MapReduce,contrib/mrunit,3,0,0.0
+Hadoop Common,mapred,73,31,42.47
+HDFS,test,55,6,10.91
+HBase,REST,4,1,25.0
+Hadoop Common,contrib/s3,1,1,100.0
+Hive,metastore,1,0,0.0
+Hive,(all),2937,260,8.85
+HBase,(all),4722,802,16.98
+HDFS,(all),2091,303,14.49
+Hadoop Common,(all),4071,866,21.27
+MapReduce,(all),2737,485,17.72

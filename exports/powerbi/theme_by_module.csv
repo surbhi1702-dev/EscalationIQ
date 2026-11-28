@@ -1,0 +1,80 @@
+theme_label,module,defects,escalations
+Table and partition DDL,HBase,311,46
+Feature does not work as documented,Hive,133,14
+NameNode and DataNode block handling,Hadoop Common,306,65
+JobTracker and job history,HBase,22,4
+Wrong query results and values,Hadoop Common,195,38
+Flaky and Windows-only test failures,HDFS,152,13
+Configuration defaults,HBase,162,10
+Start-up scripts and daemons,HDFS,36,4
+Feature does not work as documented,HDFS,51,6
+Feature does not work as documented,HBase,105,9
+Unhandled exceptions,Hadoop Common,142,24
+NameNode and DataNode block handling,Hive,7,1
+Start-up scripts and daemons,Hive,40,5
+Map/reduce task execution,Hive,90,7
+Table and partition DDL,MapReduce,8,4
+NameNode and DataNode block handling,MapReduce,21,7
+Map/reduce task execution,Hadoop Common,301,49
+Wrong query results and values,Hive,577,41
+Map/reduce task execution,HDFS,8,0
+Feature does not work as documented,Hadoop Common,136,35
+Region assignment and master,MapReduce,6,4
+Table and partition DDL,Hive,493,52
+General code defects (catch-all),Hive,568,46
+NameNode and DataNode block handling,HBase,53,13
+Start-up scripts and daemons,MapReduce,45,5
+JobTracker and job history,HDFS,9,1
+JobTracker and job history,MapReduce,483,109
+NullPointerExceptions,Hadoop Common,69,9
+Flaky and Windows-only test failures,Hadoop Common,240,34
+JobTracker and job history,Hive,76,6
+Unhandled exceptions,HDFS,53,9
+"Build, packaging and dependencies",HDFS,110,15
+Flaky and Windows-only test failures,Hive,119,11
+Unhandled exceptions,MapReduce,57,13
+NullPointerExceptions,MapReduce,67,7
+Flaky and Windows-only test failures,HBase,166,21
+Region assignment and master,HBase,932,162
+NameNode and DataNode block handling,HDFS,511,117
+Flaky and Windows-only test failures,MapReduce,158,17
+General code defects (catch-all),MapReduce,782,141
+Wrong query results and values,HDFS,86,22
+"Build, packaging and dependencies",Hadoop Common,348,64
+General code defects (catch-all),HDFS,684,130
+Start-up scripts and daemons,Hadoop Common,193,23
+Unhandled exceptions,Hive,108,11
+NullPointerExceptions,HDFS,44,9
+Wrong query results and values,HBase,543,105
+Feature does not work as documented,MapReduce,47,2
+Region assignment and master,Hive,3,0
+Map/reduce task execution,MapReduce,406,97
+Configuration defaults,HDFS,79,9
+File paths and directories,HBase,152,21
+Map/reduce task execution,HBase,37,3
+File paths and directories,HDFS,213,47
+Table and partition DDL,Hadoop Common,17,3
+Configuration defaults,Hive,97,12
+General code defects (catch-all),HBase,1456,203
+JobTracker and job history,Hadoop Common,168,33
+Region assignment and master,Hadoop Common,7,3
+File paths and directories,Hive,158,17
+Unit test failures,HDFS,161,15
+Unhandled exceptions,HBase,104,11
+File paths and directories,Hadoop Common,421,66
+Unit test failures,Hive,237,19
+Start-up scripts and daemons,HBase,116,11
+Unit test failures,MapReduce,197,35
+"Build, packaging and dependencies",MapReduce,192,18
+"Build, packaging and dependencies",HBase,203,22
+Wrong query results and values,MapReduce,99,12
+Table and partition DDL,HDFS,1,0
+Unit test failures,Hadoop Common,243,25
+Configuration defaults,MapReduce,119,16
+General code defects (catch-all),Hadoop Common,1213,172
+NullPointerExceptions,Hive,69,6
+File paths and directories,MapReduce,165,24
+"Build, packaging and dependencies",Hive,190,12
+Unit test failures,HBase,350,41
+NullPointerExceptions,HBase,145,25
+Configuration defaults,Hadoop Common,237,33

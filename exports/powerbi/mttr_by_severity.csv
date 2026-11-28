@@ -1,0 +1,31 @@
+module,severity_norm,fixed_defects,mttr_median_days,mttr_p90_days
+HBase,S1 Blocker,368,3.015,48.55
+HDFS,S1 Blocker,138,11.923,187.408
+Hadoop Common,S1 Blocker,638,5.102,41.561
+Hive,S1 Blocker,111,4.96,102.373
+MapReduce,S1 Blocker,279,6.99,80.413
+All modules,S1 Blocker,1534,5.067,61.243
+HBase,S2 Critical,356,5.968,93.424
+HDFS,S2 Critical,105,6.994,152.115
+Hadoop Common,S2 Critical,169,6.938,123.753
+Hive,S2 Critical,94,13.041,263.458
+MapReduce,S2 Critical,172,9.394,124.497
+All modules,S2 Critical,896,6.74,148.602
+HBase,S3 Major,2227,2.569,59.074
+HDFS,S3 Major,765,6.957,141.049
+Hadoop Common,S3 Major,1787,7.265,99.569
+Hive,S3 Major,1464,5.882,92.863
+MapReduce,S3 Major,958,11.695,144.306
+All modules,S3 Major,7201,5.638,97.89
+HBase,S4 Minor,643,3.0,57.789
+HDFS,S4 Minor,244,5.419,131.228
+Hadoop Common,S4 Minor,447,7.056,106.043
+Hive,S4 Minor,178,11.557,143.916
+MapReduce,S4 Minor,162,11.032,221.068
+All modules,S4 Minor,1674,5.768,107.243
+HBase,S5 Trivial,180,0.891,26.721
+HDFS,S5 Trivial,43,1.768,93.528
+Hadoop Common,S5 Trivial,99,4.107,114.174
+Hive,S5 Trivial,50,3.788,49.681
+MapReduce,S5 Trivial,44,13.07,102.923
+All modules,S5 Trivial,416,2.016,54.367

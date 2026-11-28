@@ -1,0 +1,20 @@
+{
+  "label": "not fixed within 30 days, or reopened",
+  "train_rows": 8762,
+  "test_rows": 5220,
+  "train_period": "created before 2012-01-01",
+  "test_period": "created 2012-01-01 to snapshot-180d",
+  "positive_rate_train": 0.422,
+  "positive_rate_test": 0.491,
+  "test_roc_auc": 0.767,
+  "test_pr_auc": 0.739,
+  "test_brier": 0.197,
+  "brier_if_always_base_rate": 0.255,
+  "reference_levels": {
+    "severity": "S3 Major",
+    "module": "HBase",
+    "theme": "General code defects (catch-all)"
+  },
+  "test_precision_top_decile": 0.82,
+  "intercept": 0.107
+}

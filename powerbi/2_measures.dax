@@ -1,0 +1,23 @@
+DEFINE
+	MEASURE 'eiq v_defects'[Defects] = COUNTROWS ( 'eiq v_defects' )
+	MEASURE 'eiq v_defects'[Open Defects] = CALCULATE ( [Defects], 'eiq v_defects'[is_resolved] = FALSE () )
+	MEASURE 'eiq v_defects'[Open Critical] = CALCULATE ( [Open Defects], 'eiq v_defects'[is_critical] = TRUE () )
+	MEASURE 'eiq v_defects'[MTTR Median (d)] = CALCULATE ( MEDIAN ( 'eiq v_defects'[ttr_days] ), 'eiq v_defects'[is_fixed] = TRUE () )
+	MEASURE 'eiq v_defects'[MTTR p90 (d)] = PERCENTILEX.INC ( FILTER ( 'eiq v_defects', 'eiq v_defects'[is_fixed] = TRUE () ), 'eiq v_defects'[ttr_days], 0.9 )
+	MEASURE 'eiq v_defects'[MTTR Mean (d)] = CALCULATE ( AVERAGE ( 'eiq v_defects'[ttr_days] ), 'eiq v_defects'[is_fixed] = TRUE () )
+	MEASURE 'eiq v_defects'[Reopen Rate %] = DIVIDE ( CALCULATE ( [Defects], 'eiq v_defects'[is_reopened] = TRUE () ), CALCULATE ( [Defects], FILTER ( 'eiq v_defects', 'eiq v_defects'[is_resolved] || 'eiq v_defects'[is_reopened] ) ) )
+	MEASURE 'eiq v_defects'[Escape Rate %] = DIVIDE ( CALCULATE ( [Defects], 'eiq v_defects'[found_in_field] = TRUE () ), CALCULATE ( [Defects], NOT ISBLANK ( 'eiq v_defects'[found_in_field] ) ) )
+	MEASURE 'eiq v_defects'[Critical Share %] = DIVIDE ( CALCULATE ( [Defects], 'eiq v_defects'[is_critical] = TRUE () ), [Defects] )
+	MEASURE 'eiq v_defects'[Escalations (sim)] = COUNTROWS ( 'eiq escalations' )
+	MEASURE 'eiq v_defects'[Escalations per 100 Defects] = DIVIDE ( [Escalations (sim)], [Defects] ) * 100
+
+EVALUATE
+	ROW (
+		"Defects (expect 16558)", [Defects],
+		"Open (expect 4270)", [Open Defects],
+		"MTTR median (expect 5.5)", [MTTR Median (d)],
+		"MTTR p90 (expect 93.9)", [MTTR p90 (d)],
+		"Reopen (expect 0.055)", [Reopen Rate %],
+		"Escape (expect 0.427)", [Escape Rate %],
+		"Critical (expect 0.164)", [Critical Share %]
+	)

@@ -1,0 +1,31 @@
+feature,coefficient,odds_ratio,reads_as
+mod_MapReduce,0.9950664397368039,2.7049040484225952,Module MapReduce: 2.70x the odds of a problem fix
+mod_HDFS,0.9430220736809865,2.567729572647094,Module HDFS: 2.57x the odds of a problem fix
+mod_Hive,0.836289460438945,2.3077879317618906,Module Hive: 2.31x the odds of a problem fix
+mod_Hadoop Common,0.29903732349038314,1.3485599554981516,Module Hadoop Common: 1.35x the odds of a problem fix
+theme_Table and partition DDL,0.29610258212968366,1.3446080825182711,Theme Table and partition DDL: 1.34x the odds of a problem fix
+"Module open backlog when filed (log, standardised)",0.2866460488884709,1.3319526838984197,"Module open backlog when filed (log, standardised): 1.33x the odds of a problem fix"
+sev_S4 Minor,0.24693483733543695,1.2800956956140352,Severity at triage S4 Minor: 1.28x the odds of a problem fix
+"Long report (log chars, standardised)",0.20083423160471442,1.2224221160742887,"Long report (log chars, standardised): 1.22x the odds of a problem fix"
+theme_File paths and directories,0.18622348604654476,1.2046914620272577,Theme File paths and directories: 1.20x the odds of a problem fix
+Reported against a shipped version,0.16472416218277058,1.1790678423516927,Reported against a shipped version: 1.18x the odds of a problem fix
+theme_Region assignment and master,0.1400916126486439,1.150379183313807,Theme Region assignment and master: 1.15x the odds of a problem fix
+theme_Map/reduce task execution,0.11736418131951348,1.124528887541657,Theme Map/reduce task execution: 1.12x the odds of a problem fix
+Release origin unknown,0.09543279820153579,1.1001348885066693,Release origin unknown: 1.10x the odds of a problem fix
+theme_Configuration defaults,0.08935222984241999,1.0934657397686192,Theme Configuration defaults: 1.09x the odds of a problem fix
+theme_Wrong query results and values,0.08565913156766582,1.089434911036259,Theme Wrong query results and values: 1.09x the odds of a problem fix
+theme_Unhandled exceptions,0.08065169709297079,1.083993272798734,Theme Unhandled exceptions: 1.08x the odds of a problem fix
+theme_JobTracker and job history,0.04528793952025157,1.0463290960356806,Theme JobTracker and job history: 1.05x the odds of a problem fix
+theme_Start-up scripts and daemons,0.04089765020181925,1.0417454776495076,Theme Start-up scripts and daemons: 1.04x the odds of a problem fix
+theme_NameNode and DataNode block handling,0.021000400936304425,1.0212224610826062,Theme NameNode and DataNode block handling: 1.02x the odds of a problem fix
+theme_Feature does not work as documented,0.018854163159255363,1.0190330252232753,Theme Feature does not work as documented: 1.02x the odds of a problem fix
+Has stack trace,-0.067771812795414,0.9344736841880757,Has stack trace: 0.93x the odds of a problem fix
+"theme_Build, packaging and dependencies",-0.11682369074378297,0.8897420490943296,"Theme Build, packaging and dependencies: 0.89x the odds of a problem fix"
+theme_Unit test failures,-0.16377904398543042,0.84892957725474,Theme Unit test failures: 0.85x the odds of a problem fix
+"Reporter's prior bugs (log, standardised)",-0.18384632877718804,0.8320636582424674,"Reporter's prior bugs (log, standardised): 0.83x the odds of a problem fix"
+theme_Flaky and Windows-only test failures,-0.21450473608307014,0.8069409899832893,Theme Flaky and Windows-only test failures: 0.81x the odds of a problem fix
+theme_NullPointerExceptions,-0.3301341124262414,0.7188273232907966,Theme NullPointerExceptions: 0.72x the odds of a problem fix
+sev_S2 Critical,-0.3834168087615529,0.6815287729131226,Severity at triage S2 Critical: 0.68x the odds of a problem fix
+sev_S5 Trivial,-0.41739493840894554,0.6587606986596085,Severity at triage S5 Trivial: 0.66x the odds of a problem fix
+sev_S1 Blocker,-1.0313583341805157,0.3565223550145797,Severity at triage S1 Blocker: 0.36x the odds of a problem fix
+Patch posted within 48 h,-2.024833942200599,0.13201576361494305,Patch posted within 48 h: 0.13x the odds of a problem fix

@@ -1,0 +1,18 @@
+{
+  "source": "ortu_jira_social_repository_dump",
+  "source_url": "https://github.com/marcoortu/jira-social-repository",
+  "timestamps": "naive, UTC+8",
+  "projects": [
+    "HADOOP",
+    "HDFS",
+    "MAPREDUCE",
+    "HBASE",
+    "HIVE"
+  ],
+  "rows": {
+    "issues": 35346,
+    "changelog": 184746,
+    "issue_versions": 49796,
+    "versions": 10780
+  }
+}

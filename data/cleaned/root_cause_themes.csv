@@ -1,0 +1,17 @@
+theme_id,theme_label,top_terms,n_defects
+0,Unit test failures,"tests, test, failing, unit, fail, unit tests, tests fail, failures, unit test, windows",1166
+1,Table and partition DDL,"table, create, partition, create table, column, tables, select, alter, data, insert",811
+2,Wrong query results and values,"value, column, row, return, key, returns, null, query, columns, string",1455
+3,General code defects (catch-all),"remove, client, code, log, broken, thread, warnings, add, javadoc, class",4551
+4,Flaky and Windows-only test failures,"fails, test, fails windows, windows, test fails, intermittently, occasionally, fails intermittently, fails occasionally, fails branch",819
+5,Feature does not work as documented,"work, file, work properly, correctly, properly, work correctly, windows, code, test, shell",455
+6,Unhandled exceptions,"exception, throws, throw, throws exception, throw exception, thrown, pointer exception, null pointer, null, pointer",445
+7,Region assignment and master,"region, master, server, regions, meta, region server, split, rs, regionserver, cluster",907
+8,Start-up scripts and daemons,"sh, bin, scripts, script, start, config, daemon, env, home, daemon sh",421
+9,Map/reduce task execution,"task, map, tasks, reduce, map reduce, job, tasktracker, progress, output, tracker",806
+10,JobTracker and job history,"job, history, jobs, job history, jobtracker, tracker, jobhistory, job tracker, failed, mapred",724
+11,File paths and directories,"file, files, directory, path, dfs, log, directories, user, read, fs",1078
+12,Configuration defaults,"configuration, default, xml, default xml, site, site xml, conf, property, config, value",677
+13,NameNode and DataNode block handling,"namenode, block, datanode, blocks, nn, dn, dfs, datanodes, node, data",843
+14,NullPointerExceptions,"npe, throws npe, throws, null, fails npe, throw npe, fails, throw, table, causes npe",386
+15,"Build, packaging and dependencies","build, version, jar, ant, compile, dependency, eclipse, common, maven, xml",1014

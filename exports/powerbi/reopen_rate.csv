@@ -1,0 +1,48 @@
+module,created_year,ever_resolved,reopened,reopen_rate_pct
+Hadoop Common,2006,370,11,2.97
+MapReduce,2012,463,14,3.02
+MapReduce,2013,234,19,8.12
+Hive,2013,721,8,1.11
+HBase,2013,1058,66,6.24
+Hive,2011,242,7,2.89
+Hive,2009,284,16,5.63
+MapReduce,2008,15,4,26.67
+HDFS,2007,4,0,0.0
+MapReduce,2007,1,1,100.0
+Hadoop Common,2009,419,35,8.35
+Hadoop Common,2013,250,22,8.8
+MapReduce,2010,223,7,3.14
+Hadoop Common,2012,391,34,8.7
+HDFS,2013,304,9,2.96
+HDFS,2010,194,10,5.15
+HDFS,2008,30,5,16.67
+HBase,2010,516,26,5.04
+HBase,2009,438,32,7.31
+MapReduce,2009,243,16,6.58
+Hadoop Common,2005,3,0,0.0
+HDFS,2012,446,36,8.07
+HBase,2008,383,28,7.31
+Hadoop Common,2007,562,25,4.45
+HDFS,2011,259,17,6.56
+Hive,2010,249,9,3.61
+HBase,2011,587,31,5.28
+HDFS,2006,3,1,33.33
+MapReduce,2006,0,0,
+Hive,2008,86,1,1.16
+Hive,2012,381,13,3.41
+Hadoop Common,2010,177,11,6.21
+Hadoop Common,2011,263,20,7.6
+HDFS,2009,143,12,8.39
+MapReduce,2011,517,21,4.06
+HBase,2012,743,60,8.08
+Hadoop Common,2008,919,26,2.83
+HBase,2007,252,25,9.92
+All modules,2008,1433,64,4.47
+All modules,2011,1868,96,5.14
+All modules,2012,2424,157,6.48
+All modules,2010,1359,63,4.64
+All modules,2007,819,51,6.23
+All modules,2009,1527,111,7.27
+All modules,2005,3,0,0.0
+All modules,2013,2567,124,4.83
+All modules,2006,373,12,3.22
