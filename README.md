@@ -26,6 +26,22 @@ Jira (REST API or dump) -> Python/pandas cleaning -> PostgreSQL (schema + SQL KP
 | Report | `src/escalationiq/export_powerbi.py`, `docs/powerbi_build_spec.md` | CSVs and a page-by-page Power BI spec |
 | Findings | `src/escalationiq/findings.py` -> `docs/findings.md` | Headline findings regenerated from the data |
 
+## Dashboard (Power BI)
+
+Built in Power BI Desktop on the PostgreSQL views (import mode). Report file: [EscalationIQ.pbix](EscalationIQ.pbix); relationships and DAX measures in [powerbi/](powerbi/).
+
+**Overview:** KPI cards, KPIs by module, and open backlog over time.
+
+![Overview](powerbi/page1_overview.png)
+
+**Top 20 at-risk open defects** with the reasons behind each risk score.
+
+![Top risks](powerbi/page2_toprisks.png)
+
+**Escalations per 100 defects by root-cause theme** (escalations are simulated).
+
+![Themes](powerbi/page3_themes.png)
+
 ## Headline results
 
 Snapshot 2013-12-18, 16,558 valid defects (duplicates and "not a defect" removed).
